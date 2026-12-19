@@ -1,0 +1,24 @@
+# Build directories
+build/
+build-*/
+
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated results
+results/
+
+# IDE files
+.vscode/
+
+# Compiled files
+*.o
+linux_dsp_asan
+
+# Core dumps
+core
+core.*

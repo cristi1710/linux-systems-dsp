@@ -1,0 +1,60 @@
+Linux DSP Benchmark
+
+Sampling frequency: 100 Hz
+Cutoff frequency: 10 Hz
+Useful frequency: 5 Hz
+Noise frequency: 30 Hz
+Noise amplitude: 0.3
+FIR window: 3
+Queue capacity: 64
+
+Generated samples: 1000
+Processed samples: 1000
+Dropped samples: 0
+Deadline misses: 0
+
+Wall time: 10.0011 s
+CPU usage: 1.4107%
+Initial RSS: 3584 kB
+Final RSS: 4232 kB
+Peak RSS: 4232 kB
+
+Scheduling lateness (us)
+Min: 60.315
+Max: 461.94
+Mean: 158.899
+Std dev: 50.6155
+P95: 253.232
+P99: 274.41
+
+Handoff time (us)
+Min: 28.881
+Max: 213.607
+Mean: 145.356
+Std dev: 30.8751
+P95: 192.531
+P99: 206.046
+
+Execution time (us)
+Min: 0.153
+Max: 1.727
+Mean: 0.909622
+Std dev: 0.269797
+P95: 1.296
+P99: 1.472
+
+End-to-end latency (us)
+Min: 29.282
+Max: 214.804
+Mean: 146.266
+Std dev: 31.0453
+P95: 194.004
+P99: 207.159
+
+Period jitter (us)
+Min: -302.192
+Max: 276.112
+Mean: 0.0875806
+Std dev: 48.7032
+P95: 83.581
+P99: 108.172
